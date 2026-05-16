@@ -1,0 +1,15 @@
+# Ignore python virtual environments
+venv/
+.venv/
+env/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore the heavy Kaggle dataset
+*.csv
+*.xlsx
+
+# Ignore local streamlit configuration files
+.streamlit/
